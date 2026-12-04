@@ -4,7 +4,7 @@ import { summit } from '@/content/site'
 const team = [
   {
     name: 'Hayden',
-    bio: 'Five years putting AI in front of sales teams.',
+    bio: 'Ten years in data science, analytics, and AI.',
     photo: '/team/hayden.png',
   },
   {
